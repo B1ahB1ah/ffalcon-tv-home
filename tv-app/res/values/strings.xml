@@ -1,0 +1,3 @@
+<resources>
+    <string name="purpose">仅在原厂桌面主窗口出现时打开本机桌面。可在桌面暂停或关闭，不读取窗口内容。</string>
+</resources>

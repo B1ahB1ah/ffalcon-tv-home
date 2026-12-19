@@ -1,0 +1,168 @@
+{
+  "devices": {
+    "lamp01": {
+      "bridgeId": "<BRIDGE_ID_01>",
+      "actions": {
+        "on": [
+          false,
+          true
+        ]
+      }
+    },
+    "lamp02": {
+      "bridgeId": "<BRIDGE_ID_02>",
+      "actions": {
+        "on": [
+          false,
+          true
+        ]
+      }
+    },
+    "lamp03": {
+      "bridgeId": "<BRIDGE_ID_03>",
+      "actions": {
+        "on": [
+          false,
+          true
+        ]
+      }
+    },
+    "lamp04": {
+      "bridgeId": "<BRIDGE_ID_04>",
+      "actions": {
+        "on": [
+          false,
+          true
+        ]
+      }
+    },
+    "lamp05": {
+      "bridgeId": "<BRIDGE_ID_05>",
+      "actions": {
+        "on": [
+          false,
+          true
+        ]
+      }
+    },
+    "lamp06": {
+      "bridgeId": "<BRIDGE_ID_06>",
+      "actions": {
+        "on": [
+          false,
+          true
+        ]
+      }
+    },
+    "lamp07": {
+      "bridgeId": "<BRIDGE_ID_07>",
+      "actions": {
+        "on": [
+          false,
+          true
+        ]
+      }
+    },
+    "lamp08": {
+      "bridgeId": "<BRIDGE_ID_08>",
+      "actions": {
+        "on": [
+          false,
+          true
+        ]
+      }
+    },
+    "lamp09": {
+      "bridgeId": "<BRIDGE_ID_09>",
+      "actions": {
+        "on": [
+          false,
+          true
+        ]
+      }
+    },
+    "lamp10": {
+      "bridgeId": "<BRIDGE_ID_10>",
+      "actions": {
+        "on": [
+          false,
+          true
+        ]
+      }
+    }
+  },
+  "scenes": {
+    "movie": {
+      "lamp01": true,
+      "lamp02": false,
+      "lamp03": false,
+      "lamp04": false,
+      "lamp05": false,
+      "lamp06": true,
+      "lamp07": false,
+      "lamp08": false,
+      "lamp09": false,
+      "lamp10": false
+    },
+    "game": {
+      "lamp01": false,
+      "lamp02": true,
+      "lamp03": true,
+      "lamp04": false,
+      "lamp05": false,
+      "lamp06": false,
+      "lamp07": false,
+      "lamp08": true,
+      "lamp09": false,
+      "lamp10": false
+    },
+    "dining": {
+      "lamp01": false,
+      "lamp02": false,
+      "lamp03": false,
+      "lamp04": true,
+      "lamp05": false,
+      "lamp06": false,
+      "lamp07": false,
+      "lamp08": false,
+      "lamp09": true,
+      "lamp10": false
+    },
+    "night": {
+      "lamp01": false,
+      "lamp02": false,
+      "lamp03": false,
+      "lamp04": false,
+      "lamp05": false,
+      "lamp06": false,
+      "lamp07": false,
+      "lamp08": false,
+      "lamp09": false,
+      "lamp10": true
+    },
+    "all_on": {
+      "lamp01": true,
+      "lamp02": true,
+      "lamp03": true,
+      "lamp04": true,
+      "lamp05": true,
+      "lamp06": true,
+      "lamp07": true,
+      "lamp08": true,
+      "lamp09": true,
+      "lamp10": true
+    },
+    "all_off": {
+      "lamp01": false,
+      "lamp02": false,
+      "lamp03": false,
+      "lamp04": false,
+      "lamp05": false,
+      "lamp06": false,
+      "lamp07": false,
+      "lamp08": false,
+      "lamp09": false,
+      "lamp10": false
+    }
+  }
+}

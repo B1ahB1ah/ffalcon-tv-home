@@ -1,0 +1,99 @@
+{
+  "devices": [
+    {
+      "id": "lamp01",
+      "label": "灯 01"
+    },
+    {
+      "id": "lamp02",
+      "label": "灯 02"
+    },
+    {
+      "id": "lamp03",
+      "label": "灯 03"
+    },
+    {
+      "id": "lamp04",
+      "label": "灯 04"
+    },
+    {
+      "id": "lamp05",
+      "label": "灯 05"
+    },
+    {
+      "id": "lamp06",
+      "label": "灯 06"
+    },
+    {
+      "id": "lamp07",
+      "label": "灯 07"
+    },
+    {
+      "id": "lamp08",
+      "label": "灯 08"
+    },
+    {
+      "id": "lamp09",
+      "label": "灯 09"
+    },
+    {
+      "id": "lamp10",
+      "label": "灯 10"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "movie",
+      "label": "观影",
+      "on": [
+        "lamp01",
+        "lamp06"
+      ]
+    },
+    {
+      "id": "game",
+      "label": "游戏",
+      "on": [
+        "lamp02",
+        "lamp03",
+        "lamp08"
+      ]
+    },
+    {
+      "id": "dining",
+      "label": "用餐",
+      "on": [
+        "lamp04",
+        "lamp09"
+      ]
+    },
+    {
+      "id": "night",
+      "label": "夜灯",
+      "on": [
+        "lamp10"
+      ]
+    },
+    {
+      "id": "all_on",
+      "label": "全开",
+      "on": [
+        "lamp01",
+        "lamp02",
+        "lamp03",
+        "lamp04",
+        "lamp05",
+        "lamp06",
+        "lamp07",
+        "lamp08",
+        "lamp09",
+        "lamp10"
+      ]
+    },
+    {
+      "id": "all_off",
+      "label": "全关",
+      "on": []
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+chain tv_home_input {
+    type filter hook input priority -1; policy accept;
+    iifname "br-lan" ip saddr <TV_IP> ip daddr <ROUTER_LAN_IP> tcp dport 8790 counter accept
+    ip daddr <ROUTER_LAN_IP> tcp dport 8790 counter reject with tcp reset
+}

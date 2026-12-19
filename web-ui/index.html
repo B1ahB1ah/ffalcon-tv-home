@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>雷鸟桌面</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="screen">
+  <section id="home">
+    <div class="bg-art"><div class="wall"></div></div>
+    <header><div class="status-pill"><i class="status-dot"></i><span></span></div><div class="gear-pill" aria-label="设置"></div></header>
+    <div class="time"><div class="clock-big"></div><div class="date-sub"></div></div>
+    <div class="quick"></div>
+    <div class="dock-row"></div>
+  </section>
+  <section id="panel" hidden>
+    <header><h1>智能家居</h1><div class="date-text"></div><div class="clock-pill"><span></span></div><div class="gear-btn" aria-label="设置"></div></header>
+    <div class="columns">
+      <article><h2>情景</h2><div class="scenes"></div></article>
+      <article>
+        <div class="line"><div class="plan-count">照明　<strong></strong></div><div class="round-action">还原上次</div><div class="round-power">全部关闭</div></div>
+        <div class="hero-title"></div><div class="hero-desc"></div><div class="lamps"></div>
+      </article>
+      <article><h2>室内环境</h2><div class="temp-big"></div><div class="temp-src"></div>
+        <div class="stats"><div>湿度<b class="mini-stat-val"></b></div><div>空调室温<b class="mini-stat-val"></b></div><div>亮灯<b class="mini-stat-val"></b></div></div>
+        <div class="line"><h2>家电</h2><span class="section-badge"></span></div>
+        <div class="appliances"></div>
+      </article>
+    </div>
+    <div class="dock-row"></div>
+  </section>
+  <section id="controls" hidden><article><h2></h2><p></p><div class="choices"></div></article></section>
+  <section id="settings" hidden></section>
+  <div id="message" hidden></div>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
